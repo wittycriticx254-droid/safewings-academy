@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Admissions — Safewings Academy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a class="brand" href="index.html"><span class="title">Safewings Academy</span></a>
+      <nav class="nav-links">
+        <a href="academics.html">Academics</a><a href="admissions.html">Admissions</a><a href="events.html">Events</a><a href="news.html">News</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions"><button class="icon-btn" data-toggle-theme>🌗</button><button class="icon-btn mobile-toggle" data-toggle-mobile>☰</button></div>
+    </div>
+    <div id="mobileMenu" class="container mobile-menu" hidden>
+      <a href="academics.html">Academics</a><a href="admissions.html">Admissions</a><a href="events.html">Events</a><a href="news.html">News</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="kicker">Admissions</div>
+      <h1>Join the flock</h1>
+      <p class="intro">We welcome curious learners and caring families. Start your journey with a simple, supportive process.</p>
+
+      <div class="grid">
+        <article class="card"><h3>1. Inquire</h3><p>Share your interests and questions. We’ll guide you through options.</p></article>
+        <article class="card"><h3>2. Visit</h3><p>Tour our school and see our learning in action.</p></article>
+        <article class="card"><h3>3. Apply</h3><p>Submit your application and supporting documents.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Requirements</h2>
+      <table class="table">
+        <thead><tr><th>Item</th><th>Details</th></tr></thead>
+        <tbody>
+          <tr><td>Previous reports</td><td>Last year’s report cards</td></tr>
+          <tr><td>Birth certificate</td><td>Copy of official document</td></tr>
+          <tr><td>Passport photo</td><td>Recent, clear image</td></tr>
+          <tr><td>Interview Fee</td><td>1000 Ksh</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>Application form</h2>
+      <form class="form-grid" action="#" method="post">
+        <div class="form-field"><label class="label" for="fname">First name</label><input class="input" id="fname" name="fname" required></div>
+        <div class="form-field"><label class="label" for="lname">Last name</label><input class="input" id="lname" name="lname" required></div>
+        <div class="form-field"><label class="label" for="email">Email</label><input class="input" id="email" name="email" type="email" required></div>
+        <div class="form-field"><label class="label" for="phone">Phone</label><input class="input" id="phone" name="phone" type="tel"></div>
+        <div class="form-field full"><label class="label" for="grade">Applying for grade</label>
+          <select id="grade" name="grade">
+            <option>Primary</option><option>Upper Primary</option><option>Junior Secondary</option>
+          </select>
+        </div>
+        <div class="form-field full"><label class="label" for="message">Tell us about the learner</label><textarea id="message" name="message" rows="4"></textarea></div>
+        <div class="form-field full">
+          <input type="submit" value="Submit application" class="button">
+        </div>
+      </form>
+      <p class="muted spaced">.</p>
+    </section>
+
+    <section class="section callout">
+      <strong>Fee Structure</strong> .
+    </section>
+  </main>
+
+  <footer><div class="container center muted spaced">Need help? Reach out via Contact.</div></footer>
+</body>
+</html>
